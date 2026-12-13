@@ -1,0 +1,22 @@
+AI USE DISCLOSURE
+CHEM 13 - Organic Chemistry (Lecture)
+Asynchronous Activity No. 4 - Build It, Read It
+
+Name: J.L. Mirafuentes
+Section: BS Chemical Engineering- 2A
+
+
+1. AI Tool
+
+Claude AI
+
+Gemini
+
+2. Where the AI Was Used
+
+Claude AI: Used to help draft and structure the case sheets for Organic Chemistry (DOE).
+
+Gemini: Used to refine wording and explanations, fix and organize the document template, and verify the accuracy of my answers.
+
+3. Student Statement
+I used Claude AI and Gemini strictly as study, editing, and verification aids while preparing these Organic Chemistry (DOE) case sheets. All chemical analysis, problem-solving, and final submitted work were reviewed, understood, and verified by me, and I take full academic responsibility for the content of this output.
